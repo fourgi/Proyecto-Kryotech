@@ -26,25 +26,18 @@ export default function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <div className="section-container flex items-center justify-between h-16 md:h-20">
+      <div className="section-container flex items-center justify-between h- md:h-20">
         {/* Logo */}
         <a
           href="#hero"
           onClick={(e) => { e.preventDefault(); handleClick('#hero') }}
-          className="flex items-center gap-3"
+          className="flex items-center"
         >
           <img
-            src="/images/logo-kryotech.svg"
+            src="/images/logo-kryotech.png"
             alt={COMPANY.name}
-            className="h-8 md:h-10 w-auto"
+            className="h-20 md:h-24 w-auto"
           />
-          <span
-            className={`font-heading font-bold text-xl tracking-tight transition-colors duration-500 ${
-              scrolled ? 'text-primary-900' : 'text-white'
-            }`}
-          >
-            {COMPANY.name}
-          </span>
         </a>
 
         {/* Desktop links */}

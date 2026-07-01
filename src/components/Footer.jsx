@@ -12,13 +12,12 @@ export default function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
+            <div className="mb-4">
               <img
-                src="/images/logo-kryotech.svg"
+                src="/images/logo-kryotech.png"
                 alt={COMPANY.name}
-                className="h-9 w-auto brightness-0 invert"
+                className="h-16 w-auto"
               />
-              <span className="font-heading font-bold text-xl">{COMPANY.name}</span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-md">
               {COMPANY.description}
