@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#eef6fb"/>
+  <rect x="150" y="150" width="500" height="300" rx="24" fill="#d4e8f5" stroke="#b0d5ed" stroke-width="2"/>
+  <path d="M320 220 L400 280 L480 220" stroke="#3d9ad0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M380 280 L380 380 M420 280 L420 380" stroke="#3d9ad0" stroke-width="4" stroke-linecap="round"/>
+  <rect x="340" y="340" width="120" height="40" rx="8" fill="#1d8b84" opacity="0.3"/>
+  <circle cx="400" cy="290" r="60" fill="none" stroke="#b0d5ed" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" fill="#0f4569" font-weight="600">KRYOTECH — Instalaciones</text>
+</svg>
